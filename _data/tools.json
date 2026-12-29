@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "Image to Video AI",
+    "url": "https://image-to-video.im/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Turns any still photo into a short HD video clip with audio, offering one free daily preview without login and optional credit packs.",
+    "featured": false
   }
 ]
