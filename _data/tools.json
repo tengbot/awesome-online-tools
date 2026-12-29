@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "AI Boyfriend Call",
+    "url": "https://aiboyfriendcall.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Browser-based AI voice and video call companion with 100 global personas, free 30-second live calls without sign-up, and optional HD video.",
+    "featured": false
   }
 ]
