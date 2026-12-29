@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "Free AI Video Call",
+    "url": "https://aivideocall.org/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Live 1-on-1 browser AI video and voice calling studio with camera off by default, a daily 30s free voice trial, zero biometric training, and no subscription.",
+    "featured": false
   }
 ]
